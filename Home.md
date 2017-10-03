@@ -8,3 +8,5 @@ It provides the following features:
 - Forward & reverse lookup of number/names against the internal mysql database
 - Reverse lookup for swiss phone numbers via tel.search.ch
 - Webinterface to upload/download the phonebook as excel file
+
+For installation und upgrade have a look at the install.txt and upgrade.txt files in the documentation folder
